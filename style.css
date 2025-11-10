@@ -1,0 +1,207 @@
+/* عام */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+  transition: background 0.5s ease-in-out;
+  overflow-x: hidden;
+}
+
+h1 {
+  color: #2c3e50;
+  font-size: 36px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  animation: fadeInDown 1s ease-out;
+}
+
+/* أزرار وحقول */
+input, button {
+  padding: 12px 15px;
+  margin: 5px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 8px rgba(52,152,219,0.5);
+}
+
+button {
+  cursor: pointer;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* عناصر مخفية */
+.hidden {
+  display: none;
+}
+
+/* قائمة اللاعبين */
+#playersList, #gamePlayersList {
+  list-style: none;
+  padding: 0;
+  margin: 10px auto;
+  max-width: 300px;
+  text-align: right;
+}
+
+#playersList li, #gamePlayersList li {
+  background-color: rgba(255,255,255,0.8);
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #bdc3c7;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#playersList li:hover, #gamePlayersList li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 90%;
+  max-width: 800px;
+  background-color: rgba(255,255,255,0.9);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  animation: fadeIn 1s ease-out;
+}
+
+table th, table td {
+  border: 1px solid #bdc3c7;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background-color: #3498db;
+  color: white;
+  font-size: 18px;
+}
+
+table input.category {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  text-align: center;
+}
+
+table input.category:disabled {
+  background-color: #ecf0f1;
+}
+
+/* أزرار التصحيح */
+.score-btns {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.score-btns button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.score-btns button:nth-child(1) { background-color: #27ae60; }
+.score-btns button:nth-child(2) { background-color: #e74c3c; }
+.score-btns button:nth-child(3) { background-color: #f39c12; }
+
+.score-btns button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+/* العمود الإجمالي */
+.total-points {
+  font-weight: bold;
+  background-color: #dcdde1;
+  font-size: 16px;
+}
+
+/* العد التنازلي */
+#timer {
+  font-size: 28px;
+  font-weight: bold;
+  color: #e67e22;
+  animation: pulse 1s infinite;
+}
+
+/* الحروف */
+#currentLetter, #letterDisplay {
+  font-size: 40px;
+  font-weight: bold;
+  color: #c0392b;
+  margin: 15px 0;
+  display: inline-block;
+  padding: 15px 25px;
+  border-radius: 50%;
+  background: #f8c291;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  animation: spin 1s linear infinite;
+}
+
+/* الهوست */
+#hostControls {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: rgba(236, 240, 241, 0.9);
+  display: inline-block;
+  border-radius: 10px;
+  border: 1px solid #bdc3c7;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* رسائل التنبيه */
+input:invalid {
+  border: 2px solid red;
+}
+
+/* أنيمشنات */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

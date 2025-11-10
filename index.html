@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>🚌 أتوبيس كومبليت - Multiplayer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚌 أتوبيس كومبليت</h1>
+
+  <div id="start">
+    <input id="name" placeholder="اسمك">
+    <button id="create">إنشاء غرفة جديدة</button>
+    <br>
+    <input id="roomCode" placeholder="كود الغرفة">
+    <button id="join">انضم لغرفة</button>
+  </div>
+
+  <div id="room" class="hidden">
+    <h2>كود الغرفة: <span id="codeDisplay"></span></h2>
+    <h3>اللاعبين:</h3>
+    <ul id="playersList"></ul>
+
+    <div id="hostControls" class="hidden">
+      <button id="spinWheel">تدوير العجلة لاختيار حرف</button>
+      <p>الحرف المختار: <span id="letterDisplay">?</span></p>
+      <button id="startGame" disabled>ابدأ اللعبة</button>
+    </div>
+  </div>
+
+  <div id="game" class="hidden">
+    <h2>🚀 اللعبة بدأت!</h2>
+    <p>اللاعبون الحاليون في اللعبة:</p>
+    <ul id="gamePlayersList"></ul>
+
+    <p>الحرف الحالي: <span id="currentLetter"></span></p>
+
+    <table border="1">
+      <thead>
+        <tr>
+          <th>ولد</th>
+          <th>بنت</th>
+          <th>جماد</th>
+          <th>نبات</th>
+          <th>حيوان</th>
+          <th>بلد</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="text" class="category" data-type="boy"></td>
+          <td><input type="text" class="category" data-type="girl"></td>
+          <td><input type="text" class="category" data-type="object"></td>
+          <td><input type="text" class="category" data-type="plant"></td>
+          <td><input type="text" class="category" data-type="anmol"></td>
+          <td><input type="text" class="category" data-type="country"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>الوقت المتبقي: <span id="timer">90</span> ثانية</p>
+    <button id="submitAnswers">تسليم الإجابات</button>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
